@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StudentOS Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<a href="notes.html">
+<button>Open Notes</button>
+</a>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>🎓 StudentOS</h2>
+
+<ul>
+
+<li class="active"><i class="fas fa-home"></i> Dashboard</li>
+
+<li><i class="fas fa-book"></i> Notes</li>
+
+<li><i class="fas fa-tasks"></i> Assignments</li>
+
+<li><i class="fas fa-calendar"></i> Timetable</li>
+
+<li><i class="fas fa-graduation-cap"></i> CGPA</li>
+
+<li><i class="fas fa-robot"></i> AI Tutor</li>
+
+<li><i class="fas fa-cog"></i> Settings</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<header>
+
+<div>
+<h1>Hello, Student 👋</h1>
+<p>Welcome back! Ready to study?</p>
+</div>
+
+<div class="top-right">
+
+<input type="text" placeholder="Search...">
+
+<button id="darkBtn">
+🌙
+</button>
+
+<img src="https://i.pravatar.cc/50" class="profile">
+
+</div>
+
+</header>
+
+<div class="cards">
+
+<div class="card blue">
+<h3>Assignments</h3>
+<h1>5</h1>
+<p>Pending Tasks</p>
+</div>
+
+<div class="card green">
+<h3>Notes</h3>
+<h1>22</h1>
+<p>Saved Files</p>
+</div>
+
+<div class="card orange">
+<h3>CGPA</h3>
+<h1>8.64</h1>
+<p>Current Score</p>
+</div>
+
+<div class="card purple">
+<h3>Study Streak</h3>
+<h1>15 🔥</h1>
+<p>Days</p>
+</div>
+
+</div>
+
+<div class="dashboard-grid">
+
+<div class="box">
+
+<h2>Today's Tasks</h2>
+
+<ul>
+
+<li>✔ DBMS Assignment</li>
+
+<li>✔ React Practice</li>
+
+<li>✔ Coding Questions</li>
+
+<li>✔ Revise OS</li>
+
+</ul>
+
+</div>
+
+<div class="box">
+
+<h2>Upcoming Exams</h2>
+
+<div class="exam">
+
+<h3>Computer Networks</h3>
+
+<p>5 Days Left</p>
+
+</div>
+
+<div class="exam">
+
+<h3>Operating Systems</h3>
+
+<p>12 Days Left</p>
+
+</div>
+
+</div>
+
+<div class="box">
+
+<h2>Study Progress</h2>
+
+<div class="progress">
+
+<div class="fill"></div>
+
+</div>
+
+<h3>72% Completed</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
